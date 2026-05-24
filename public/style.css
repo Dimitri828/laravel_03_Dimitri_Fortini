@@ -1,0 +1,78 @@
+:root{
+    --wh: rgb(230, 230, 230);
+    --bl:rgb(10,10,10);
+    --az:rgb(128,177,206);
+    --or:rgb(233, 72, 25);
+    --ye:rgb(252, 252, 80);
+}
+body{
+    background-color: rgba(233, 72, 25, 0.6);
+}
+h1,h2,h3,h4,.h1,.h2,.h3,.h4{
+    font-family: "Cantata One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--or);
+}
+h1{
+    text-shadow: 2px 2px 4px var(--ye);
+}
+/* Navbar */
+.navbar{
+    height: 75px;
+    background-color: rgb(222, 70, 21);
+}
+.nav-link{
+    font-weight: bold;
+    color: var(--wh);
+    transition: 0.3s;
+}
+.nav-link:hover{
+    color: var(--ye);
+    transform: scale(1.1);
+}
+.navbar img{
+    height: 100px;
+    border-radius: 50%;
+}
+/* Header */
+.header-img{
+    height: 80vh;
+    background-image:linear-gradient(rgba(10, 10, 10,0.3),rgba(10, 10, 10,0.3)),url(https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABVlIlYk7_C_yzEKv6KBe2FF4CVlzhU-CZraawU2qxFhvVtIDNclaZXo56QpHlzhBMoR4gWmS1p8kxPDSegHJzzcG06vCgD5k73v-Vf61t3sqKDHbaSfp_dNY-Q.jpg?r=25a) ;
+    background-repeat: no-repeat;
+    
+}
+
+/* Footer */
+footer{
+    background-color: var(--or);
+}
+footer a{
+    color: var(--bl);
+}
+
+/* Homepage */
+.text-box{
+    background-color: rgba(10, 10, 10,0.5);
+    color: var(--wh);
+}
+
+/* General */
+.card{
+    height: 460px;
+    background-color: var(--or);
+    border: 2px solid var(--az);
+}
+.card img{
+    height: 300px;
+}
+
+/* detail */
+.btn-custom{
+    background-color: var(--az);
+}
+
+.about-me{
+    color: var(--bl);
+    font-weight: bold;
+}
